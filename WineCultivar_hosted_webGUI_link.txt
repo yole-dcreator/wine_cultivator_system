@@ -1,0 +1,154 @@
+========================================
+WINE CULTIVAR ORIGIN PREDICTION SYSTEM
+Submission Information
+========================================
+
+Name: Ureigho Ogheneyoleme
+Matric Number: 22CG031969
+
+Machine Learning Algorithm Used: Random Forest Classifier
+
+Model Persistence Method: Joblib (.pkl files)
+
+Live URL of Hosted Application: [To be updated after deployment]
+Deploy to: Render.com, PythonAnywhere, or Streamlit Cloud
+
+GitHub Repository Link: [To be updated with GitHub repository URL]
+
+========================================
+PROJECT DETAILS
+========================================
+
+Project Title: Wine Cultivar Origin Prediction System
+
+Objective:
+Predict the cultivar (origin/class) of wine based on its chemical properties using 
+the UCI Wine Dataset.
+
+Algorithm Details:
+- Algorithm: Random Forest Classifier
+- Number of Estimators: 100
+- Max Depth: 10
+- Features Selected: 6 out of 13 available features
+
+Selected Features:
+1. alcohol (alcohol percentage)
+2. malic_acid (malic acid content)
+3. ash (ash content)
+4. total_phenols (total phenolic compounds)
+5. flavanoids (flavanoid content)
+6. color_intensity (color intensity measurement)
+
+Model Performance:
+- Training Accuracy: 100.0%
+- Testing Accuracy: 97.22%
+- Precision (Weighted): 0.9744
+- Recall (Weighted): 0.9722
+- F1-Score (Weighted): 0.9723
+
+Data Preprocessing:
+- Missing Values: None found
+- Feature Scaling: StandardScaler applied (mandatory)
+- Train-Test Split: 80-20 with stratification
+
+Target Variable:
+- Cultivar 0: Class 1
+- Cultivar 1: Class 2
+- Cultivar 2: Class 3
+
+========================================
+PROJECT STRUCTURE
+========================================
+
+WineCultivar_Project_UreighoOgheneyoleme_22CG031969/
+├── app.py                          # Flask web application
+├── requirements.txt                # Python package dependencies
+├── WineCultivar_hosted_webGUI_link.txt  # This submission file
+├── model/
+│   ├── model_building.ipynb       # Model development notebook
+│   ├── wine_cultivar_model.pkl    # Trained Random Forest model
+│   ├── scaler.pkl                 # StandardScaler for feature scaling
+│   └── selected_features.pkl      # List of selected features
+├── static/
+│   ├── style.css                  # CSS styling
+│   └── script.js                  # JavaScript for form handling
+└── templates/
+    └── index.html                 # HTML template for web GUI
+
+========================================
+DEPLOYMENT INSTRUCTIONS
+========================================
+
+1. Clone or download the project
+2. Install dependencies: pip install -r requirements.txt
+3. Ensure model files exist in the /model directory
+4. Run Flask app: python app.py
+5. Access the application at http://localhost:5000
+
+For Production Deployment:
+- Use gunicorn or similar WSGI server
+- Set DEBUG=False in Flask app
+- Use environment variables for configuration
+- Deploy to Render, PythonAnywhere, or Streamlit Cloud
+
+========================================
+TECHNOLOGIES USED
+========================================
+
+Backend:
+- Flask 3.0.0 (Web framework)
+- scikit-learn 1.7.2 (ML algorithms)
+- joblib 1.5.3 (Model persistence)
+- pandas 2.3.3 (Data handling)
+- numpy 1.24.3 (Numerical computing)
+
+Frontend:
+- HTML5
+- CSS3
+- JavaScript (Vanilla)
+
+Data Analysis:
+- matplotlib 3.10.8 (Visualization)
+- seaborn 0.13.2 (Statistical visualization)
+- Jupyter Notebook (Development)
+
+========================================
+HOW TO USE THE WEB APPLICATION
+========================================
+
+1. Input Wine Chemical Properties:
+   - Enter values for the 6 selected chemical features
+   - Each field has recommended ranges based on the dataset
+
+2. Make Prediction:
+   - Click the "Predict Cultivar" button
+   - The application will process the input and return results
+
+3. View Results:
+   - Predicted cultivar (Class 1, 2, or 3)
+   - Confidence percentage
+   - Probability distribution for all classes
+   - Summary of input features
+
+4. Make Another Prediction:
+   - Click "Make Another Prediction" to reset and try new inputs
+
+========================================
+NOTES
+========================================
+
+- The model was trained on the UCI Wine Dataset with 178 samples
+- Performance metrics achieved 97.22% accuracy on test data
+- Feature scaling is automatically applied during prediction
+- All features are normalized using StandardScaler
+- The application is production-ready for deployment
+
+========================================
+Contact Information
+========================================
+
+Student: Ureigho Ogheneyoleme
+Matric Number: 22CG031969
+Project: Wine Cultivar Origin Prediction System
+
+========================================
